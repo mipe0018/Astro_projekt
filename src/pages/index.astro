@@ -1,19 +1,31 @@
 ---
-
+//Import style-sheets
+import PageLayout from "../layouts/PageLayout.astro"
+//Import components
+import Card from "../components/Card.astro"
+import Bigcard from "../components/Bigcard.astro"
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro_projekt</h1>
-		<h2>hej hej hej med dig</h2>
-		<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Architecto dolorem animi molestiae veritatis, nulla deleniti assumenda atque asperiores quae iusto maiores, culpa expedita perferendis voluptatem ratione debitis optio tenetur deserunt.</p>
+<PageLayout>
+		<section>
+			<h2>Overskrift</h2>
+		<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi accusamus ratione reiciendis quia, repellendus alias saepe, molestias reprehenderit, in maxime facere? Nesciunt porro, omnis mollitia ea saepe repellat. Hic, fuga.</p>
+</section>
+<!--Card section -->
+<section>
+	<h2>Card sektion</h2>
+<div class="grid_3_column">
+		<Card img="/imgs/pop-art-02.webp" headline="Card Overskrift 1" text="porro, omnis mollitia ea saepe repellat." />
+		<Card img="/imgs/pop-art-02.webp" headline="Card Overskrift 2" text="ipsum dolor sit amet consectetur adipisicing ." />
+		<Card img="/imgs/pop-art-02.webp" headline="Card Overskrift 3" text="esciunt porro, omnis mollitia ea saepe repellat. Hic," />
+		</div></section>
+		<!--Bigcard section -->
+		<section>
+			<h2>Bigcard sektion</h2>
+			<div class="grid_2_column">
+<Bigcard img="/imgs/pop-art-01.webp" headline="Card Overskriorro, omnis mollitia ea saepe repellat. Hic,ft 3" text="esciunt poorro, omnis mollitia ea saepe repellat. Hic,rro, omnis mollitia ea saepe repellat. Hic," direction="left"/>
+<Bigcard img="/imgs/pop-art-01.webp" headline="Card Overskorro, omnis mollitia ea saepe repellat." text="esciunt porro, omnis mollitia ea sorro, omnis mollitia ea saepe repellat. Hic,aepe repellat. Hic," direction="right"/></div>
+		</section>
+		</PageLayout>
 	</body>
 </html>

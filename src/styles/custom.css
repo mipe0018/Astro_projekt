@@ -1,0 +1,28 @@
+/*Fonts*/
+
+@font-face {
+    font-family: Montserrat-regular;
+    src: url(/public/fonts/Montserrat-Regular.ttf);
+}
+@font-face {
+    font-family: Montserrat-bold;
+    src: url(/public/fonts/Montserrat-Bold.ttf);
+}
+
+:root {
+  /* colors */
+  --prime-green: rgb(130, 191, 101);
+
+  /* font sizes */
+  --h1-size: 48px;
+  --p-size: 18px;
+  --nav-li-size: 20px;
+  --cta-font-size: 128px;
+
+  /* fonts */
+  --h1-font: "montserrat-regular";
+  --h2-font: "montserrat-bold";
+  --h3-font: "montserrat";
+  --h4-font: "montserrat";
+  --p-font: "montserrat";
+}
